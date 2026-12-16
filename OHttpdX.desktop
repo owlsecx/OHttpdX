@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=OHttpdX
+Comment=Web-server configuration auditor (Apache/nginx/Caddy)
+Exec=OHttpdX
+Icon=utilities-terminal
+Terminal=true
+Categories=Security;Network;Utility;
+Keywords=apache;nginx;caddy;web;tls;owasp;audit;owlsec;
