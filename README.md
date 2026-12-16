@@ -19,9 +19,7 @@ Apache · nginx · Caddy · TLS · listing · disclosure · proxy · WebDAV · a
 
 ---
 
-> ⚠️ **AUTHORISED USE ONLY.** Audit server configurations only on hosts you own
-> or are permitted to assess. OHttpdX is read-only and never connects to a
-> running server.
+> ⚠️ **AUTHORISED USE ONLY** — Audit server configurations only on hosts you own or are permitted to assess. OHttpdX is read-only and never connects to a running server. Unauthorised use is illegal.
 
 ## 📌 Overview
 
@@ -56,6 +54,12 @@ emits SARIF for CI — without ever touching a live server.
 - **Score & grade**, CI gating (`--min-severity` / `--fail-on`), `--demo` self-test
 - Export: **TXT · Markdown · JSON · CSV · SARIF**
 - Interactive menu TUI and a full non-interactive CLI
+
+## ⚙️ Requirements
+
+- **Linux**
+- Prebuilt binary: nothing else needed
+- From source: Python 3.8+, standard library only
 
 ## 📥 Install
 
