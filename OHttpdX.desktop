@@ -1,5 +1,6 @@
 [Desktop Entry]
 Type=Application
+Version=1.0
 Name=OHttpdX
 Comment=Web-server configuration auditor (Apache/nginx/Caddy)
 Exec=OHttpdX
