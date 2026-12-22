@@ -8,7 +8,7 @@ version = "1.0"
 description = "Web-server configuration auditor — offline, read-only parsers for Apache, nginx and Caddy build a configuration tree (sections/includes/inheritance/snippets), auto-discovered under a root with chroot-style rebasing, then rules covering TLS, directory listing, information disclosure, proxy, WebDAV, auth and CGI/PHP mapped to CWE + OWASP Top 10 with file:line evidence, a score/grade and TXT/MD/JSON/CSV/SARIF export"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["apache", "nginx", "caddy", "web-server", "tls", "owasp", "cwe", "audit", "sarif", "owlsec"]
 classifiers = [
